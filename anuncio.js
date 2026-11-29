@@ -36,7 +36,7 @@ for(let k=0;k<3;k++){
   const nomes=[...sec().querySelectorAll('input')].filter(i=>i.offsetParent&&i.placeholder==='Digite ou Selecione');
   const ruim=nomes.find(i=>i.value&&i.value!=='Tamanho');
   if(!ruim)break;
-  let p=ruim;for(let j=0;j<8&&p;j++){p=p.parentElement;const x=p&&p.querySelector('.options-close-btn, [class*=close], [class*=delete]');if(x){x.click();break;}}
+  ruim.closest('.variation-edit-item-content').querySelector('.variation-delete-btn').click();
   await S(800);
 }
 let nomes=[...sec().querySelectorAll('input')].filter(i=>i.offsetParent&&i.placeholder==='Digite ou Selecione');
