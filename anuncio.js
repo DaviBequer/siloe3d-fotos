@@ -67,3 +67,32 @@ if(P.publicar){[...document.querySelectorAll('button')].find(b=>b.textContent.tr
  log.push(r);}
 return log.join(' | ');
 };
+window.__desc=(nome,sobre)=>`Cortador de biscoito ${nome} com carimbo, impresso em 3D pela Siloé 3D.
+${sobre}
+
+O QUE VEM
+- 1 cortador (branco): corta a massa no formato
+- 1 carimbo (preto): marca o desenho em relevo na massa
+- 1 pegador: encaixa atrás do carimbo para pressionar
+
+TAMANHOS (escolha na variação)
+- P: biscoito de 6 cm
+- M: biscoito de 8 cm
+- G: biscoito de 10 cm
+
+COMO USAR
+1. Abra a massa com uns 5 mm de espessura e corte com o cortador.
+2. Encaixe o pegador no carimbo e pressione de leve sobre o biscoito.
+3. Leve ao forno normalmente.
+Dica: polvilhe farinha no carimbo antes de cada uso para a massa não grudar.
+
+CUIDADOS
+- Lavar à mão com água morna e detergente neutro.
+- Não usar na lava-louças nem deixar no sol ou perto do forno quente (o plástico pode deformar).
+
+Serve para biscoito, cookie, pasta americana, biscuit e massinha.
+Impresso sob encomenda e conferido à mão antes do envio.
+
+Siloé 3D — feito camada por camada.`;
+window.__rodar=async(k,publicar=true)=>{const D=await(await fetch('https://raw.githubusercontent.com/DaviBequer/siloe3d-fotos/main/produtos.json?'+Date.now())).json();const d=D[k];
+ try{return k+': '+await window.__anunciar({fotos:d.fotos,titulo:d.titulo,desc:window.__desc(d.nome,d.sobre),precos:['14,90','16,90','19,90'],envio:['0,1','15','15','5'],publicar});}catch(e){return k+': ERRO '+e.message;}};
