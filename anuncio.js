@@ -56,9 +56,12 @@ await S(1000);
 {const h=[...document.querySelectorAll('div,section')].find(e=>e.firstElementChild&&e.firstElementChild.textContent.trim()==='Envio'&&e.querySelector('input'));
  const ins=[...h.querySelectorAll('input')].filter(i=>i.type!=='checkbox'&&i.offsetParent);
  P.envio.forEach((v,k)=>set(ins[k],v));await S(2000);
- const row=[...h.querySelectorAll('*')].find(e=>/Correios/.test(e.textContent)&&e.querySelector('.eds-switch')&&e.querySelectorAll('.eds-switch').length===1&&e.textContent.length<200);
- const sw=row&&row.querySelector('.eds-switch');
- if(sw&&!/open|checked|active/.test(sw.className))sw.click();
+ let sw=null;
+ for(let k=0;k<16;k++){const row=[...h.querySelectorAll('*')].find(e=>/Correios/.test(e.textContent)&&e.querySelectorAll('.eds-switch').length===1&&e.textContent.length<200);
+  sw=row&&row.querySelector('.eds-switch');
+  if(sw&&/eds-switch--open/.test(sw.className))break;
+  if(sw&&!/disabled/.test(sw.className))sw.click();
+  await S(800);}
  await S(800);log.push('correios '+(sw?sw.className:'?'));}
 {const row=leaf('Condição').closest('.edit-row, .grid-item, [class*=row]');row.querySelector('.eds-selector, [class*=selector], input').click();await S(700);leaf('Novo').click();await S(500);}
 // 5. publicar
