@@ -19,7 +19,9 @@ log.push('fotos '+boxes().length);
 set([...document.querySelectorAll('input')].find(i=>/Nome da marca/.test(i.placeholder)),P.titulo);
 await S(800);
 [...document.querySelectorAll('button')].find(b=>b.textContent.trim()==='Next Step').click();
-await until(()=>document.querySelector('.ql-container'));
+await until(()=>document.querySelector('.ql-container')||/selecione a categoria/.test(document.body.innerText));
+await S(1500);
+if(!document.querySelector('.ql-container')){const c=[...document.querySelectorAll('*')].find(e=>e.childElementCount===0&&e.textContent.trim()==='Casa e Decoração > Artigos de Cozinha > Assadeiras e Decorações'&&e.offsetParent);c.click();await until(()=>document.querySelector('.ql-container'));}
 await S(2500);
 log.push((document.body.innerText.match(/Categoria\n([^\n]+)/)||[,'?'])[1]);
 // 2. descrição e marca
