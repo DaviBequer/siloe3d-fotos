@@ -1,0 +1,162 @@
+{
+ "boneco-de-neve": {
+  "nome": "Boneco de Neve",
+  "titulo": "Cortador de Biscoito Boneco de Neve Natal com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Boneco de neve com cartola, cachecol e botões. Fica lindo com glacê branco.",
+  "fotos": [
+   "boneco-de-neve-capa",
+   "boneco-de-neve-pecas",
+   "boneco-de-neve-uso"
+  ]
+ },
+ "sino": {
+  "nome": "Sino de Natal",
+  "titulo": "Cortador de Biscoito Sino de Natal com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Sino com faixas decoradas para enfeitar a mesa de Natal.",
+  "fotos": [
+   "sino-capa",
+   "sino-pecas",
+   "sino-uso"
+  ]
+ },
+ "bengala": {
+  "nome": "Bengala de Natal",
+  "titulo": "Cortador de Biscoito Bengala Doce de Natal com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Bengala com as listras do doce marcadas na massa.",
+  "fotos": [
+   "bengala-capa",
+   "bengala-pecas",
+   "bengala-uso"
+  ]
+ },
+ "gorro": {
+  "nome": "Gorro do Papai Noel",
+  "titulo": "Cortador de Biscoito Gorro do Papai Noel com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Gorro com pompom e barra felpuda marcada na massa.",
+  "fotos": [
+   "gorro-capa",
+   "gorro-pecas",
+   "gorro-uso"
+  ]
+ },
+ "presente": {
+  "nome": "Caixa de Presente",
+  "titulo": "Cortador de Biscoito Caixa de Presente Natal com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Caixinha de presente com laço e fita, para Natal e aniversários.",
+  "fotos": [
+   "presente-capa",
+   "presente-pecas",
+   "presente-uso"
+  ]
+ },
+ "meia": {
+  "nome": "Meia de Natal",
+  "titulo": "Cortador de Biscoito Meia de Natal com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Meia de Natal com barra e bolinhas.",
+  "fotos": [
+   "meia-capa",
+   "meia-pecas",
+   "meia-uso"
+  ]
+ },
+ "casinha": {
+  "nome": "Casinha de Natal",
+  "titulo": "Cortador de Biscoito Casinha de Natal com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Casinha com porta, janelas e telhado, no estilo da casinha de gengibre.",
+  "fotos": [
+   "casinha-capa",
+   "casinha-pecas",
+   "casinha-uso"
+  ]
+ },
+ "homem-biscoito": {
+  "nome": "Homem-Biscoito",
+  "titulo": "Cortador de Biscoito Homem Biscoito Gengibre Natal com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "O clássico boneco de gengibre, com olhos, sorriso e botões.",
+  "fotos": [
+   "homem-biscoito-capa",
+   "homem-biscoito-pecas",
+   "homem-biscoito-uso"
+  ]
+ },
+ "ovo": {
+  "nome": "Ovo de Páscoa",
+  "titulo": "Cortador de Biscoito Ovo de Páscoa com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Ovo de Páscoa com zigue-zague e onda marcados na massa.",
+  "fotos": [
+   "ovo-capa",
+   "ovo-pecas",
+   "ovo-uso"
+  ]
+ },
+ "cenoura": {
+  "nome": "Cenoura",
+  "titulo": "Cortador de Biscoito Cenoura Páscoa com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Cenoura com folhas, para a Páscoa e festas de coelhinho.",
+  "fotos": [
+   "cenoura-capa",
+   "cenoura-pecas",
+   "cenoura-uso"
+  ]
+ },
+ "pintinho": {
+  "nome": "Pintinho",
+  "titulo": "Cortador de Biscoito Pintinho Páscoa com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Pintinho com bico e asinhas, para a Páscoa e festas de fazendinha.",
+  "fotos": [
+   "pintinho-capa",
+   "pintinho-pecas",
+   "pintinho-uso"
+  ]
+ },
+ "coracao": {
+  "nome": "Coração",
+  "titulo": "Cortador de Biscoito Coração com Carimbo Dia das Mães Namorados - Forminha 3D Tamanhos P M G",
+  "sobre": "Coração com borda marcada, para Dia das Mães, Dia dos Namorados e casamentos.",
+  "fotos": [
+   "coracao-capa",
+   "coracao-pecas",
+   "coracao-uso"
+  ]
+ },
+ "nuvem": {
+  "nome": "Nuvem",
+  "titulo": "Cortador de Biscoito Nuvem Chá de Bebê com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Nuvem com carinha dormindo, para chá de bebê e festa de nuvens.",
+  "fotos": [
+   "nuvem-capa",
+   "nuvem-pecas",
+   "nuvem-uso"
+  ]
+ },
+ "body-bebe": {
+  "nome": "Body de Bebê",
+  "titulo": "Cortador de Biscoito Body de Bebê Chá Revelação com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Body de bebê com coraçãozinho e botões, para chá de bebê e chá revelação.",
+  "fotos": [
+   "body-bebe-capa",
+   "body-bebe-pecas",
+   "body-bebe-uso"
+  ]
+ },
+ "balao": {
+  "nome": "Balão",
+  "titulo": "Cortador de Biscoito Balão Aniversário com Carimbo - Forminha 3D Tamanhos P M G",
+  "sobre": "Balão de festa com rostinho, para aniversários.",
+  "fotos": [
+   "balao-capa",
+   "balao-pecas",
+   "balao-uso"
+  ]
+ },
+ "domino": {
+  "nome": "Dominó",
+  "titulo": "Cortador de Biscoito Dominó com Carimbo Jogo Infantil - Forminha 3D Tamanhos P M G",
+  "sobre": "Corte vários dominós, marque a linha do meio com o carimbo e faça os pontinhos com gotas de chocolate. Vira brincadeira com as crianças.",
+  "fotos": [
+   "domino-capa",
+   "domino-pecas",
+   "domino-uso"
+  ]
+ }
+}
